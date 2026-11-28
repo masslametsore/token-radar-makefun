@@ -1,3 +1,7 @@
+[![bounty](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+![rank](https://make.fun/badge/token-radar-01/masslametsore/token-radar-makefun/rank.svg)
+![reward](https://make.fun/badge/token-radar-01/masslametsore/token-radar-makefun/reward.svg)
+
 # Token Launch Radar — make.fun entry
 
 Entry for the make.fun bounty [Build the best token launch radar](https://make.fun/bounty/token-radar-01).
